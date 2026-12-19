@@ -2,53 +2,79 @@
 
 <p align="center">
   <a href="https://www.khanalasbin.com.np/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/imak02/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:asbin.khanal@nepal.gov.np">Email</a>
+  <a href="https://www.khanalasbin.com.np/tools"><b>Network Tools</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/imak02/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:asbin.khanal@nepal.gov.np"><b>Email</b></a>
 </p>
 
-Namaste! I’m Asbin, a computer engineer at Nepal’s **Integrated Data Management Center (IDMC)**. I manage virtual machines and troubleshoot network issues to keep government cloud services secure and available.
+**Namaste, I’m Asbin.** I help run the cloud infrastructure behind Nepal’s government services. When a citizen files a form or an agency opens a record, nobody should have to think about the servers underneath. Making sure they never have to is my job.
 
-I’m pursuing an **M.Sc. in Computer Engineering** at Pulchowk Campus, Tribhuvan University, specializing in **Network and Cyber Security**.
+## Inside the data center
 
-## Projects
+**Computer Engineer · Integrated Data Management Center (IDMC)** <br>
+<sub>September 2024 – present &nbsp; · &nbsp; Nepal</sub>
 
-**[Developer Tools](https://www.khanalasbin.com.np/tools)** · A browser toolkit for everyday troubleshooting. Check where a domain points, inspect HTTP headers, or calculate the address range of a subnet.
+<p>
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/infrastructure-mobile.svg">
+  <img width="100%" src="./assets/infrastructure.svg" alt="Server racks, virtual machines, a network monitor and DNS services">
+</picture>
+</p>
 
-**MERN Blog** · A blogging app with a [React frontend](https://github.com/imak02/mern-blog) and a [Node.js API](https://github.com/imak02/mern-blog-api) backed by MongoDB.
+I **design and implement data center architecture**, from planning network connections to configuring servers for **virtualization**. I set up virtual machines and administer **Linux** and **Windows Server** environments that government agencies run on.
 
-## What I work with
+I **monitor network traffic**, keep **DNS records** accurate, and help modernize the infrastructure that public services depend on.
 
-**Systems** &nbsp; `Linux` `Windows Server` `Virtualization` `Load balancing`
+### When a site stops loading
 
-**Security** &nbsp; `Zero Trust` `SIEM` `Incident response`
+<p>
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/troubleshooting-mobile.svg">
+  <img width="100%" src="./assets/troubleshooting.svg" alt="Four terminal windows: check DNS with dig, trace the network path with traceroute, find a 502 error and restart the app, then confirm a 200 OK">
+</picture>
+</p>
 
-**Automation** &nbsp; `Python` `Bash` `GitHub Actions`
+Every outage gets the same three questions, in the same order. Where does the domain point? Is the network path clear? Is the server healthy? Working through them one by one turns “the site is down” into a specific fix, fast.
 
-## From the terminal
+### Tools I built for the job
 
-<details>
-<summary><strong>Field notes</strong> · Three questions I ask before a change</summary>
+<p>
+<a href="https://www.khanalasbin.com.np/tools">
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/network-tools-mobile.svg">
+  <img width="100%" src="./assets/network-tools.svg" alt="A network switch whose eight ports are labeled DNS Lookup, IP Lookup, Port Checker, HTTP Headers, Subnet Calculator, WHOIS Lookup, CIDR Calculator and User-Agent Parser">
+</picture>
+</a>
+</p>
 
-1. **What could go offline?** Trace the dependencies and check that the failover path works.
-2. **How do we go back?** Identify the last good configuration and agree on when to roll back.
-3. **How do we know it worked?** Test the service from a user’s perspective and compare the results with the baseline.
+The checks I run every day are on [my site](https://www.khanalasbin.com.np/tools) for anyone to use: look up DNS and WHOIS records, inspect HTTP headers, test a port, or work out a subnet. There are 21 tools in all, including encoding, formatting and security utilities.
 
-</details>
+## How I got here
 
-<details>
-<summary><strong>Capture the flag</strong> · Can you read the last log entry?</summary>
+<p>
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/climb-mobile.svg">
+  <img width="100%" src="./assets/climb.svg" alt="A trail up a Himalayan ridge: MERN stack in bachelor’s days, .NET trainee at Bajra Technologies in 2024, Computer Engineer at IDMC now, and an M.Sc. in Network and Cyber Security ahead">
+</picture>
+</p>
 
-Join the two lines, then decode the message.
+I started out building apps, and that still shapes how I run infrastructure: I know what the software on top of it needs.
 
-```text
-ZmxhZ3t6M3IwX3RydXN0X2J1
-dF95MHVfZzB0XzFufQ==
-```
+<p>
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/development-mobile.svg">
+  <img width="100%" src="./assets/development.svg" alt=".NET MAUI with C#, REST APIs and PostgreSQL at Bajra Technologies. MERN with MongoDB, Express, React and Node.js from bachelor’s projects.">
+</picture>
+</p>
 
-*Hint — The two trailing equals signs are padding.*
+**Bachelor’s days · MERN stack** <br>
+I learned full-stack development building web apps with MongoDB, Express, React and Node.js. My blog project pairs a [React frontend](https://github.com/imak02/mern-blog) with a [Node.js and Express API](https://github.com/imak02/mern-blog-api) that stores posts in MongoDB.
 
-</details>
+**Bajra Technologies · .NET Trainee** <br>
+<sub>June – August 2024</sub> <br>
+I built cross-platform app screens in **C# and .NET MAUI**, working with REST APIs and PostgreSQL.
 
----
+**Next ridge** <br>
+I’m pursuing an **M.Sc. in Computer Engineering (Network and Cyber Security)** at Pulchowk Campus, Tribhuvan University. I’m interested in how network design can keep public services online, even when something fails.
 
-Away from the terminal, I write stories and catch up on cricket. 🏏
+<p align="center"><em>Outside work and class, I write stories and follow cricket.</em></p>

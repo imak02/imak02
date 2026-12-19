@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Troubleshooting a site that stops loading: check DNS, trace the network path, fix the server, back online" font-family="Arial,Helvetica,sans-serif" stroke-linecap="round" stroke-linejoin="round"><title>Troubleshooting a site that stops loading: check DNS, trace the network path, fix the server, back online</title>
+<defs>
+<linearGradient id="sea" x2="1" y2="0.15"><stop stop-color="#0e253f"/><stop offset="1" stop-color="#113d54"/></linearGradient>
+<linearGradient id="steel" x2="0.6" y2="1"><stop stop-color="#5686b0"/><stop offset="1" stop-color="#244164"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop stop-color="#203e62"/><stop offset="1" stop-color="#0a1d38"/></linearGradient>
+<linearGradient id="glass" x2="0.3" y2="1"><stop stop-color="#61fff0"/><stop offset="1" stop-color="#278ab1"/></linearGradient>
+<linearGradient id="peach" x2="0.25" y2="1"><stop stop-color="#ffe7a7"/><stop offset="1" stop-color="#ff8e6c"/></linearGradient>
+<linearGradient id="sky" x2="1" y2=".36"><stop stop-color="#08162b"/><stop offset=".5" stop-color="#102741"/><stop offset="1" stop-color="#164b60"/></linearGradient>
+<linearGradient id="ridge" x2=".2" y2="1"><stop stop-color="#3488a0"/><stop offset="1" stop-color="#102e4e"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#48dedd" stop-opacity=".25"/><stop offset="1" stop-color="#40d5db" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm"><stop stop-color="#ff9f7a" stop-opacity=".22"/><stop offset="1" stop-color="#ff9f7a" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#b4e4fa" opacity=".17"/></pattern>
+<pattern id="stars" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.3" fill="#8acdcc" opacity=".22"/></pattern>
+<style>
+@media (prefers-reduced-motion: no-preference){
+.packet{animation:travel 7s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-1000}}
+.blink{animation:blink 1.1s steps(2,jump-none) infinite}
+.blink2{animation:blink 1.7s steps(2,jump-none) infinite}
+.blink3{animation:blink .8s steps(2,jump-none) infinite}
+@keyframes blink{50%{opacity:.15}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(.5);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.cursor{animation:blink 1s steps(2,jump-none) infinite}
+}
+</style><clipPath id="cut"><rect width="1200" height="300" rx="20"/></clipPath></defs>
+<g clip-path="url(#cut)">
+<rect width="1200" height="300" fill="url(#sea)"/>
+<rect width="1200" height="300" fill="url(#dot)"/>
+<path d="M20 126H1180" stroke="#051d30" stroke-width="12"/>
+<path d="M20 126H1180" stroke="#41ceb9" stroke-width="3"/>
+<path class="packet" d="M20 126H1180" stroke="#e4fff6" stroke-width="5" stroke-dasharray="16 984" fill="none"/>
+<rect x="34" y="40" width="262" height="168" rx="12" fill="url(#panel)" stroke="#5484a5" stroke-width="1.6"/>
+<path d="M34 70H296" stroke="#5484a5" stroke-width="1" opacity=".6"/>
+<circle cx="52" cy="55" r="4" fill="#f6a27f"/>
+<circle cx="66" cy="55" r="4" fill="#ffd98e"/>
+<circle cx="80" cy="55" r="4" fill="#6ef6dc"/>
+<text x="280" y="60" font-size="13" font-weight="400" text-anchor="end" fill="#82a1bc" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1">01</text>
+<text x="49" y="96" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#d6e6f2">dig +short &lt;site&gt;</tspan></text>
+<text x="49" y="118" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#9fb6c9">203.0.113.24</tspan></text>
+<text x="49" y="162" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#6ef6dc">✓ resolves correctly</tspan></text>
+<text x="165.0" y="264" font-size="27" font-weight="bold" text-anchor="middle" fill="#e8f8ff">Check DNS</text>
+<rect x="321" y="40" width="262" height="168" rx="12" fill="url(#panel)" stroke="#5484a5" stroke-width="1.6"/>
+<path d="M321 70H583" stroke="#5484a5" stroke-width="1" opacity=".6"/>
+<circle cx="339" cy="55" r="4" fill="#f6a27f"/>
+<circle cx="353" cy="55" r="4" fill="#ffd98e"/>
+<circle cx="367" cy="55" r="4" fill="#6ef6dc"/>
+<text x="567" y="60" font-size="13" font-weight="400" text-anchor="end" fill="#82a1bc" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1">02</text>
+<text x="336" y="96" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#d6e6f2">traceroute 203.0.113.24</tspan></text>
+<text x="336" y="118" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#9fb6c9"> 1  10.0.0.1      1 ms</tspan></text>
+<text x="336" y="140" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#9fb6c9"> 2  10.20.0.1     3 ms</tspan></text>
+<text x="336" y="162" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#9fb6c9"> 3  203.0.113.24  6 ms</tspan></text>
+<text x="336" y="184" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#6ef6dc">✓ path is clear</tspan></text>
+<text x="452.0" y="264" font-size="27" font-weight="bold" text-anchor="middle" fill="#e8f8ff">Trace the path</text>
+<circle cx="739.0" cy="124.0" r="183.39999999999998" fill="url(#warm)"/>
+<rect x="608" y="40" width="262" height="168" rx="12" fill="url(#panel)" stroke="#c98a74" stroke-width="1.6"/>
+<path d="M608 70H870" stroke="#c98a74" stroke-width="1" opacity=".6"/>
+<circle cx="626" cy="55" r="4" fill="#f6a27f"/>
+<circle cx="640" cy="55" r="4" fill="#ffd98e"/>
+<circle cx="654" cy="55" r="4" fill="#6ef6dc"/>
+<text x="854" y="60" font-size="13" font-weight="400" text-anchor="end" fill="#82a1bc" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1">03</text>
+<text x="623" y="96" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#d6e6f2">curl -I https://&lt;site&gt;</tspan></text>
+<text x="623" y="118" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#ff9f7a">HTTP/1.1 502 Bad Gateway</tspan></text>
+<text x="623" y="140" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#d6e6f2">systemctl restart app</tspan></text>
+<text x="623" y="162" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#6ef6dc">● app is running</tspan></text>
+<text x="739.0" y="264" font-size="27" font-weight="bold" text-anchor="middle" fill="#e8f8ff">Fix the server</text>
+<circle cx="1026.0" cy="124.0" r="196.5" fill="url(#halo)"/>
+<rect x="895" y="40" width="262" height="168" rx="12" fill="url(#panel)" stroke="#6ef6dc" stroke-width="1.6"/>
+<path d="M895 70H1157" stroke="#6ef6dc" stroke-width="1" opacity=".6"/>
+<circle cx="913" cy="55" r="4" fill="#f6a27f"/>
+<circle cx="927" cy="55" r="4" fill="#ffd98e"/>
+<circle cx="941" cy="55" r="4" fill="#6ef6dc"/>
+<text x="1141" y="60" font-size="13" font-weight="400" text-anchor="end" fill="#82a1bc" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1">04</text>
+<text x="910" y="96" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#d6e6f2">curl -I https://&lt;site&gt;</tspan></text>
+<text x="910" y="118" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#6ef6dc">HTTP/1.1 200 OK</tspan></text>
+<text x="910" y="162" font-size="15" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" xml:space="preserve"><tspan fill="#78f6db">$ </tspan><tspan fill="#78f6db" class="cursor">▌</tspan></text>
+<circle cx="1121" cy="174" r="20" fill="url(#glass)" stroke="#bafff6" stroke-width="1.5"/>
+<path d="M1112 174l6 6 12-13" fill="none" stroke="#06233a" stroke-width="4"/>
+<text x="1026.0" y="264" font-size="27" font-weight="bold" text-anchor="middle" fill="#e8f8ff">Back online</text>
+</g></svg>

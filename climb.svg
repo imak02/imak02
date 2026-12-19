@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Career climb: MERN stack in bachelor's days, .NET trainee at Bajra Technologies (2024), Computer Engineer at IDMC since September 2024, M.Sc. in Network and Cyber Security in progress" font-family="Arial,Helvetica,sans-serif" stroke-linecap="round" stroke-linejoin="round"><title>Career climb: MERN stack in bachelor's days, .NET trainee at Bajra Technologies (2024), Computer Engineer at IDMC since September 2024, M.Sc. in Network and Cyber Security in progress</title>
+<defs>
+<linearGradient id="sea" x2="1" y2="0.15"><stop stop-color="#0e253f"/><stop offset="1" stop-color="#113d54"/></linearGradient>
+<linearGradient id="steel" x2="0.6" y2="1"><stop stop-color="#5686b0"/><stop offset="1" stop-color="#244164"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1"><stop stop-color="#203e62"/><stop offset="1" stop-color="#0a1d38"/></linearGradient>
+<linearGradient id="glass" x2="0.3" y2="1"><stop stop-color="#61fff0"/><stop offset="1" stop-color="#278ab1"/></linearGradient>
+<linearGradient id="peach" x2="0.25" y2="1"><stop stop-color="#ffe7a7"/><stop offset="1" stop-color="#ff8e6c"/></linearGradient>
+<linearGradient id="sky" x2="1" y2=".36"><stop stop-color="#08162b"/><stop offset=".5" stop-color="#102741"/><stop offset="1" stop-color="#164b60"/></linearGradient>
+<linearGradient id="ridge" x2=".2" y2="1"><stop stop-color="#3488a0"/><stop offset="1" stop-color="#102e4e"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#48dedd" stop-opacity=".25"/><stop offset="1" stop-color="#40d5db" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm"><stop stop-color="#ff9f7a" stop-opacity=".22"/><stop offset="1" stop-color="#ff9f7a" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#b4e4fa" opacity=".17"/></pattern>
+<pattern id="stars" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.3" fill="#8acdcc" opacity=".22"/></pattern>
+<style>
+@media (prefers-reduced-motion: no-preference){
+.packet{animation:travel 7s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-1000}}
+.blink{animation:blink 1.1s steps(2,jump-none) infinite}
+.blink2{animation:blink 1.7s steps(2,jump-none) infinite}
+.blink3{animation:blink .8s steps(2,jump-none) infinite}
+@keyframes blink{50%{opacity:.15}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(.5);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.cursor{animation:blink 1s steps(2,jump-none) infinite}
+}
+</style><clipPath id="cut"><rect width="1200" height="360" rx="20"/></clipPath></defs>
+<g clip-path="url(#cut)">
+<rect width="1200" height="360" fill="url(#sky)"/>
+<rect width="1200" height="360" fill="url(#stars)"/>
+<circle cx="1130" cy="50" r="230" fill="url(#halo)"/>
+<circle cx="1132" cy="48" r="32" fill="url(#peach)"/>
+<path fill="#1b4a63" opacity=".75" d="M0 280 120 225 230 248 330 170 420 206 560 128 650 170 760 116 880 160 960 140 1200 230V360H0Z"/>
+<path fill="#4f8fa3" opacity=".55" d="m330 170 22 18-12-2-6 12-8-14-14 3ZM560 128l26 22-14-3-8 13-9-16-14 2ZM760 116l25 20-13-2-9 12-6-14-15 4Z"/>
+<path fill="url(#ridge)" d="M0 360V328L110 310 255 274 400 238 560 196 720 152 880 108 1040 62 1110 110 1160 122 1200 160V360Z"/>
+<path fill="#123655" d="M1040 62 1110 110 1160 122 1200 160V360H900L980 240 950 200 1015 148Z"/>
+<path fill="#d2f3e9" d="m1040 62-58 24 20 0-14 14 34-14 8 12 10-16 22 12 14-4Z"/>
+<g fill="none" stroke="#57dfcf" stroke-width="1.2" opacity=".18"><path d="M300 350 420 280 560 320 690 240 820 290 960 210M520 360l130-90 90 60 120-120"/></g>
+<path fill="#0e2946" d="M0 360V338L180 322 330 334 470 312 640 336 820 308 1000 330 1200 302V360Z"/>
+<path d="M110 318 L400 246 L720 160" fill="none" stroke="#051d30" stroke-width="10"/>
+<path d="M110 318 L400 246 L720 160" fill="none" stroke="#60f3d4" stroke-width="3"/>
+<path class="packet" d="M110 318 L400 246 L720 160" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="18 982"/>
+<path d="M720 160 L1040 70" fill="none" stroke="#60f3d4" stroke-width="2.5" stroke-dasharray="3 9" opacity=".75"/>
+<circle cx="110" cy="318" r="7" fill="#082636" stroke="#6ffff0" stroke-width="4"/>
+<circle cx="400" cy="246" r="7" fill="#082636" stroke="#6ffff0" stroke-width="4"/>
+<path d="M720 154V114" stroke="#d2f3e9" stroke-width="2.5"/><path d="M720 114l30 8-30 9Z" fill="url(#peach)"/>
+<circle cx="720" cy="160" r="12" fill="none" stroke="#ffb48f" stroke-width="2.5" class="ping"/>
+<circle cx="720" cy="160" r="7" fill="#082636" stroke="#ffb48f" stroke-width="4"/>
+<circle cx="1040" cy="70" r="7" fill="#082636" stroke="#6ffff0" stroke-width="4" opacity=".6"/>
+<text x="710" y="126" font-size="13" font-weight="bold" text-anchor="end" fill="#ffb48f" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="2">YOU ARE HERE</text>
+<g><rect x="24" y="186" width="214" height="90" rx="10" fill="#081c33" fill-opacity=".9" stroke="#2c5c7a" stroke-width="1.4"/><text x="39" y="211" font-size="13" font-weight="400" text-anchor="start" fill="#78f6db" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1.5">BACHELOR'S DAYS</text><text x="39" y="240" font-size="23" font-weight="bold" text-anchor="start" fill="#f6faff">MERN stack</text><text x="39" y="263" font-size="16" font-weight="400" text-anchor="start" fill="#9fb6c9">Full-stack web apps</text></g>
+<g><rect x="262" y="128" width="206" height="90" rx="10" fill="#081c33" fill-opacity=".9" stroke="#2c5c7a" stroke-width="1.4"/><text x="277" y="153" font-size="13" font-weight="400" text-anchor="start" fill="#78f6db" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1.5">JUN – AUG 2024</text><text x="277" y="182" font-size="23" font-weight="bold" text-anchor="start" fill="#f6faff">.NET Trainee</text><text x="277" y="205" font-size="16" font-weight="400" text-anchor="start" fill="#9fb6c9">Bajra Technologies</text></g>
+<g><rect x="708" y="202" width="280" height="90" rx="10" fill="#081c33" fill-opacity=".9" stroke="#ffb48f" stroke-width="1.4"/><text x="723" y="227" font-size="13" font-weight="400" text-anchor="start" fill="#ffb48f" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1.5">SEP 2024 – NOW</text><text x="723" y="256" font-size="23" font-weight="bold" text-anchor="start" fill="#f6faff">Computer Engineer</text><text x="723" y="279" font-size="16" font-weight="400" text-anchor="start" fill="#9fb6c9">IDMC · Government data center</text></g>
+<g opacity=".85"><rect x="962" y="106" width="226" height="90" rx="10" fill="#081c33" fill-opacity=".9" stroke="#2c5c7a" stroke-width="1.4"/><text x="977" y="131" font-size="13" font-weight="400" text-anchor="start" fill="#82a1bc" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" letter-spacing="1.5">NEXT RIDGE</text><text x="977" y="160" font-size="23" font-weight="bold" text-anchor="start" fill="#f6faff">M.Sc. in progress</text><text x="977" y="183" font-size="16" font-weight="400" text-anchor="start" fill="#9fb6c9">Network &amp; Cyber Security</text></g>
+</g></svg>
