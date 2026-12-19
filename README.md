@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://www.khanalasbin.com.np/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.khanalasbin.com.np/tools"><b>Network Tools</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/imak02/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="mailto:asbin.khanal@nepal.gov.np"><b>Email</b></a>
 </p>
@@ -16,8 +15,8 @@
 
 <p>
 <picture>
-  <source media="(max-width: 620px)" srcset="./assets/infrastructure-mobile.svg">
-  <img width="100%" src="./assets/infrastructure.svg" alt="Server racks, virtual machines, a network monitor and DNS services">
+  <source media="(max-width: 620px)" srcset="./infrastructure-mobile.svg">
+  <img width="100%" src="./infrastructure.svg" alt="Server racks, virtual machines, a network monitor and DNS services">
 </picture>
 </p>
 
@@ -29,32 +28,19 @@ I **monitor network traffic**, keep **DNS records** accurate, and help modernize
 
 <p>
 <picture>
-  <source media="(max-width: 620px)" srcset="./assets/troubleshooting-mobile.svg">
-  <img width="100%" src="./assets/troubleshooting.svg" alt="Four terminal windows: check DNS with dig, trace the network path with traceroute, find a 502 error and restart the app, then confirm a 200 OK">
+  <source media="(max-width: 620px)" srcset="./troubleshooting-mobile.svg">
+  <img width="100%" src="./troubleshooting.svg" alt="Four terminal windows: check DNS with dig, trace the network path with traceroute, find a 502 error and restart the app, then confirm a 200 OK">
 </picture>
 </p>
 
 Every outage gets the same three questions, in the same order. Where does the domain point? Is the network path clear? Is the server healthy? Working through them one by one turns “the site is down” into a specific fix, fast.
 
-### Tools I built for the job
-
-<p>
-<a href="https://www.khanalasbin.com.np/tools">
-<picture>
-  <source media="(max-width: 620px)" srcset="./assets/network-tools-mobile.svg">
-  <img width="100%" src="./assets/network-tools.svg" alt="A network switch whose eight ports are labeled DNS Lookup, IP Lookup, Port Checker, HTTP Headers, Subnet Calculator, WHOIS Lookup, CIDR Calculator and User-Agent Parser">
-</picture>
-</a>
-</p>
-
-The checks I run every day are on [my site](https://www.khanalasbin.com.np/tools) for anyone to use: look up DNS and WHOIS records, inspect HTTP headers, test a port, or work out a subnet. There are 21 tools in all, including encoding, formatting and security utilities.
-
 ## How I got here
 
 <p>
 <picture>
-  <source media="(max-width: 620px)" srcset="./assets/climb-mobile.svg">
-  <img width="100%" src="./assets/climb.svg" alt="A trail up a Himalayan ridge: MERN stack in bachelor’s days, .NET trainee at Bajra Technologies in 2024, Computer Engineer at IDMC now, and an M.Sc. in Network and Cyber Security ahead">
+  <source media="(max-width: 620px)" srcset="./climb-mobile.svg">
+  <img width="100%" src="./climb.svg" alt="A trail up a Himalayan ridge: MERN stack in bachelor’s days, .NET trainee at Bajra Technologies in 2024, Computer Engineer at IDMC now, and an M.Sc. in Network and Cyber Security ahead">
 </picture>
 </p>
 
@@ -62,13 +48,13 @@ I started out building apps, and that still shapes how I run infrastructure: I k
 
 <p>
 <picture>
-  <source media="(max-width: 620px)" srcset="./assets/development-mobile.svg">
-  <img width="100%" src="./assets/development.svg" alt=".NET MAUI with C#, REST APIs and PostgreSQL at Bajra Technologies. MERN with MongoDB, Express, React and Node.js from bachelor’s projects.">
+  <source media="(max-width: 620px)" srcset="./development-mobile.svg">
+  <img width="100%" src="./development.svg" alt=".NET MAUI with C#, REST APIs and PostgreSQL at Bajra Technologies. MERN with MongoDB, Express, React and Node.js from bachelor’s projects.">
 </picture>
 </p>
 
 **Bachelor’s days · MERN stack** <br>
-I learned full-stack development building web apps with MongoDB, Express, React and Node.js. My blog project pairs a [React frontend](https://github.com/imak02/mern-blog) with a [Node.js and Express API](https://github.com/imak02/mern-blog-api) that stores posts in MongoDB.
+I learned full-stack development building web apps with MongoDB, Express, React and Node.js and deployed them in Vercel.
 
 **Bajra Technologies · .NET Trainee** <br>
 <sub>June – August 2024</sub> <br>
